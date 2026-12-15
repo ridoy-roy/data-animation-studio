@@ -1,8 +1,7 @@
 from pathlib import Path
-import csv,math,subprocess as sp,statistics
+import argparse,csv,math,shutil,subprocess as sp,statistics
 from PIL import Image,ImageDraw,ImageFont
 from functools import lru_cache
-from bisect import bisect_right
 P=Path(__file__).parent
 W,H,FPS=1080,1350,30
 DURATION=41.5
@@ -10,7 +9,8 @@ paper='#F5F7FA'; ink='#10253D'; muted='#52687E'; teal='#047E85'; dark='#0A2036';
 colors={'DHL':'#DA2430','DSV':'#254F9B','KN':'#20436B','NX':'#769F13','EXPD':'#C54443','CHR':'#1398BE','UPS':'#A06D29','FDX':'#6741A2','JBH':'#C3951E','MAERSK':'#148DAD'}
 labels={'DHL':'DHL Group','DSV':'DSV','KN':'Kuehne+Nagel','NX':'NX Group','EXPD':'Expeditors','CHR':'C.H. Robinson','UPS':'UPS','FDX':'FedEx','JBH':'J.B. Hunt','MAERSK':'Maersk'}
 data={}
-for r in csv.DictReader(open(P/'Logistics_Margin_Data.csv')):data.setdefault(int(r['year']),{})[r['company']]=float(r['margin_pct'])
+with (P/'Logistics_Margin_Data.csv').open(encoding='utf-8',newline='') as stream:
+ for r in csv.DictReader(stream):data.setdefault(int(r['year']),{})[r['company']]=float(r['margin_pct'])
 years=sorted(data); assert len(years)==10 and all(set(v)==set(labels) for v in data.values())
 # 1.5s opening, nine 3.1s transitions, 1.3s anchor holds, 1.7s final hold.
 # A smoothstep starts and ends each interpolation at zero velocity.
@@ -45,8 +45,10 @@ for n in range(1,len(states)):
 @lru_cache(None)
 def f(size,bold=True):
  path=P/'fonts'/('Inter_700Bold.ttf' if bold else 'Inter_400Regular.ttf')
- try:return ImageFont.truetype(str(path),size)
- except OSError:return ImageFont.truetype('DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf',size)
+ for candidate in [str(path), 'DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf', 'Arial Bold.ttf' if bold else 'Arial.ttf', 'arialbd.ttf' if bold else 'arial.ttf']:
+  try:return ImageFont.truetype(candidate,size)
+  except OSError:pass
+ return ImageFont.load_default(size=size)
 def tx(d,x,y,s,size,c=ink,anchor='lm',limit=1000,bold=True):
  while f(size,bold).getlength(s)>limit and size>16:size-=1
  d.text((x,y),s,font=f(size,bold),fill=c,anchor=anchor)
@@ -148,10 +150,29 @@ def frame(n):
  if n>=FPS*38.3:
   tx(d,1030,1166,'Music: The Power — Savfk (CC BY 4.0)',17,'#B9D2E3','rm',limit=474,bold=False)
  return im
+def main(argv=None):
+ parser=argparse.ArgumentParser(description="Render the public, silent operating-margin visualization.")
+ parser.add_argument("--snapshot", type=int, choices=years, help="Export an exact reported fiscal-year frame.")
+ parser.add_argument("--output", type=Path, help="Destination file; defaults to output/ under the project.")
+ args=parser.parse_args(argv)
+ if args.snapshot is not None:
+  out=args.output or P/"output"/f"snapshot_{args.snapshot}.png"
+  out.parent.mkdir(parents=True,exist_ok=True)
+  n=next(i for i,st in enumerate(states) if st[2] and years[st[0]]==args.snapshot)
+  frame(n).save(out)
+  print(f"Saved {out}")
+  return
+ if not shutil.which("ffmpeg"):
+  parser.error("FFmpeg is required for video export; install it and add it to PATH, or use --snapshot.")
+ out=args.output or P/"output"/"logistics_light.mp4"
+ out.parent.mkdir(parents=True,exist_ok=True)
+ cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','-threads','4','-movflags','+faststart',str(out)]
+ with sp.Popen(cmd,stdin=sp.PIPE) as proc:
+  try:
+   for n in range(len(states)):proc.stdin.write(frame(n).tobytes())
+  finally:proc.stdin.close()
+  if proc.wait()!=0:raise RuntimeError("FFmpeg encoding failed")
+ print(f"Saved {out}")
+
 if __name__=='__main__':
- for n in [0,138,270,400,543,666,798,930,1062,1194,1244]:
-  frame(n).save(P/f'qa_{n}.png')
- cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','-threads','4',str(P/'silent_reach.mp4')]
- p=sp.Popen(cmd,stdin=sp.PIPE)
- for n in range(len(states)):p.stdin.write(frame(n).tobytes())
- p.stdin.close();assert p.wait()==0
+ main()

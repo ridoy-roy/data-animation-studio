@@ -2,6 +2,10 @@
 
 A personal financial analysis and data storytelling case study by Ridoy Roy. Compare reported group-level operating profitability across ten selected global transport and logistics companies. This is not a top-ten global profitability ranking or a freight-forwarding-only comparison.
 
+![2025 reported operating margins — public text-only preview](preview.png)
+
+*Preview of the public renderer using actual 2025 figures and company names; the LinkedIn edition contains identification logos and licensed music.*
+
 ## What the data shows
 
 | Reported fiscal year | Company with highest margin in this sample | Operating margin |
@@ -13,6 +17,8 @@ A personal financial analysis and data storytelling case study by Ridoy Roy. Com
 The 2022 and 2025 results were achieved by different groups. Rate cycles, changes in business scope and accounting treatment affect the comparison; no causal attribution is inferred from these ratios alone.
 
 ## Evidence and reproducibility
+
+- [Company-specific financial insights](Company_Insights.md): context from annual reports and management disclosures.
 
 - [Source data — 100 observations](Logistics_Margin_Data.csv): revenue, operating profit, units, calculated margin and row-level source links.
 - [Audit log](Audit_Log.csv): previous and corrected values, old and replacement sources, review status.
@@ -27,10 +33,11 @@ The 2022 and 2025 results were achieved by different groups. Rate cycles, change
 Install Python 3.11+, Pillow and FFmpeg. Run from this directory:
 ```bash
 python validate.py
-python -m pip install Pillow
+python -m pip install "Pillow>=10.4,<14"
+python render_editorial.py --snapshot 2025
 python render_editorial.py
 ```
-The renderer uses locally installed DejaVu Sans fonts and text identification by default, unless the operator supplies licensed or otherwise authorized local assets in `logos/` and `fonts/`. The public render intentionally omits music.
+The snapshot is saved to `output/snapshot_2025.png` and the MP4 to `output/logistics_editorial.mp4`. Snapshot export works without FFmpeg; video export requires FFmpeg on PATH. The renderer uses available system fonts or a bundled Pillow fallback and text identification by default. Supply authorized local assets in `logos/` and `fonts/` if desired. The public render intentionally omits music. Use `--help` for output options.
 
 ### Data quality
 

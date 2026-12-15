@@ -1,0 +1,14 @@
+# Company-specific financial observations
+
+The comparison uses consolidated reported operating profit divided by consolidated revenue, not a freight-forwarding-only margin. The following observations draw on issuer disclosures; they are not investment recommendations or judgments about service quality.
+
+| Company | Observation | Context |
+|---|---|---|
+| Maersk | 37.9% in 2022, 6.5% in 2025 | The 2022 annual report attributes exceptional ocean profitability to high freight rates. In 2025, lower ocean freight rates reduced earnings despite volume growth. [2022 annual report](https://www.maersk.com/~/media_sc9/maersk/news/press-releases/files/2023/apmm-annual-report-2022.pdf#page=38) · [2025 annual report](https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=22) |
+| DSV | Revenue grew 48% in 2025; operating margin after special items fell from 9.1% to 6.1% | The Schenker acquisition increased scale while the annual report identifies DKK 4.527 billion in transaction and integration costs as special items. The before-special-items metric differs from this case study's reported EBIT. [2025 annual report](https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12) · [Financial performance](https://dsv.gcs-web.com/static-files/473ce9ab-291b-42fc-90d0-bff4ee07e4f6#page=22) |
+| C.H. Robinson | FY2025 revenue fell 8.4% while operating profit increased 18.8%; margin improved from 3.8% to 4.9% | Management attributes improved income from operations primarily to productivity and cost optimization. Revenue was affected by the Europe Surface Transportation divestiture, lower ocean pricing/volume and lower fuel surcharges. [2025 issuer release](https://investor.chrobinson.com/news/press-releases/news-details/2026/C-H--Robinson-Reports-2025-Fourth-Quarter-Results/default.aspx) · [SEC proxy disclosure](https://www.sec.gov/Archives/edgar/data/1043277/000104327726000011/chrw-20260323.htm) |
+| Expeditors | 9.5% in 2025, highest among the ten selected groups that year | The annual report records operating income of USD 1.053 billion on revenue of USD 11.069 billion. Its forwarding model illustrates why margins across different capital structures should be assessed alongside returns on capital and cash flow, not used alone as a quality ranking. [2025 annual report](https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2025-annual-report.pdf#page=62) |
+
+The reported causes are paraphrased from management disclosures, not independent proof of causation. Differences in accounting periods, business scope, acquisitions, asset intensity and revenue presentation limit comparability. NX FY2021 covers nine months. Refer to [methodology](Methodology_and_LinkedIn_Post.md) and [source data](Logistics_Margin_Data.csv).
+
+Independent educational analysis based on public information. No affiliation, sponsorship or employer endorsement implied.

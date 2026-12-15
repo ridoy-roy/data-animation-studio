@@ -2,9 +2,13 @@
 
 A reproducible Python framework for creating short, data-driven ranking animations for social video and portfolio projects.
 
-![Synthetic ranking animation preview](assets/demo.gif)
+## Featured project: Global logistics operating margins (2006–2025)
 
-*Reduced-frame-rate preview: fictional forwarders and synthetic figures. The example is a demonstration of the animation engine.*
+[![2025 actual operating margin results](projects/logistics-operating-margins/preview.png)](projects/logistics-operating-margins/README.md)
+
+Ten listed groups, 100 source-linked observations and a fully reproducible calculation and rendering workflow. The public preview uses actual reported group-level financial data; ten selected fiscal years, not every year.
+
+**[Explore the financial analysis, dataset, interpretation and methodology](projects/logistics-operating-margins/README.md)** | [Company-specific insights](projects/logistics-operating-margins/Company_Insights.md)
 
 ## What it does
 
@@ -16,6 +20,8 @@ A reproducible Python framework for creating short, data-driven ranking animatio
 - Exports H.264 MP4 and individual PNG frames.
 
 ## Quick start
+
+The general-purpose demo uses fictional data. The featured financial project has its own documented renderer and validation script.
 
 Install Python 3.11 or later and make FFmpeg available on your PATH.
 
@@ -30,6 +36,12 @@ python studio.py examples/synthetic.csv --synthetic --source "Synthetic demonstr
 The default output is 1080 × 1350 at 30 fps. It is silent and can be combined with audio you have permission to use. For a still image, supply `--snapshot 2024 --output output/preview.png`.
 
 Use `--help` to see available settings, including timeline speed, hold duration, measurement units, chart title and optional local logos.
+
+## Synthetic animation example
+
+![Synthetic ranking animation preview](assets/demo.gif)
+
+*Fictional forwarders and synthetic figures, shown only to demonstrate the general animation engine.*
 
 ## Projects
 
@@ -47,4 +59,4 @@ This is a personal educational visualization project using published information
 
 ## Development
 
-Run the tests before changing the ranking or rendering logic. Contributions and reuse remain subject to applicable permissions. No open-source license has been selected at this stage.
+Run `python -m unittest discover -s tests -v` before changing the ranking or rendering logic. The suite covers both the general-purpose engine and the real financial case study; the dataset checker also reconciles its audit log. Contributions and reuse remain subject to applicable permissions. No open-source license has been selected at this stage.
