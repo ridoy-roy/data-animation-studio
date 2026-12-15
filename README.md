@@ -37,10 +37,11 @@ Use `--help` to see available settings, including timeline speed, hold duration,
 | --- | --- | --- |
 | Synthetic ranking demo | Available | Runnable sample, illustrated above |
 | Global air freight forwarders, 2016–2026 | Method documented | [Sources and methodology](docs/air-freight.md) |
+| **Global logistics operating margins, 2006–2025** | **Published case study** | [Data, validation, methodology and renderer](projects/logistics-operating-margins/README.md) |
 
 ## Data and assets
 
-See the [CSV specification](docs/data-format.md) and [publication checklist](docs/publication-checklist.md). Real-world use requires a verified dataset and appropriate rights to any third-party assets. The repository contains original code and fictional numerical examples. The original branded air-freight footage, source dataset, logos, fonts, voice stems and music are excluded from this public repository.
+See the [CSV specification](docs/data-format.md) and [publication checklist](docs/publication-checklist.md). Real-world use requires a verified dataset and appropriate rights to any third-party assets. The repository contains original code, clearly labeled fictional numerical examples, and a real-world logistics financial case study with row-level public financial sources. The original branded air-freight footage, source dataset, logos, fonts, voice stems and music are excluded from this public repository.
 
 This is a personal educational visualization project using published information. Rankings are descriptive of the stated measurement and do not evaluate service quality. Company names and marks, when supplied by the operator, identify the relevant entities. No sponsorship or endorsement is implied.
 
