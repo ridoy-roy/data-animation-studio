@@ -1,50 +1,49 @@
-# Global logistics operating margins | 2006–2025
+# Global Logistics Operating Margins | 2006–2025
 
-A personal financial analysis and data storytelling case study by Ridoy Roy. Compare reported group-level operating profitability across ten selected global transport and logistics companies. This is not a top-ten global profitability ranking or a freight-forwarding-only comparison.
+A comparative financial analysis of ten selected global logistics and transportation groups, based on 100 reported financial observations.
 
-![2025 reported operating margins — public text-only preview](preview.png)
+![2025 reported operating margins](preview.png)
 
-*Preview of the public renderer using actual 2025 figures and company names; the LinkedIn edition contains identification logos and licensed music.*
+## Key findings
 
-## What the data shows
+| Company | Financial observation |
+|---|---|
+| Maersk | Operating margin peaked at 37.9% in 2022 before declining to 6.5% in 2025. |
+| DSV | Margin declined from 9.1% to 6.1% in 2025, during the Schenker acquisition and integration. |
+| C.H. Robinson | Margin improved from 3.8% to 4.9% in 2025 despite declining revenue. |
+| Expeditors | Led the selected group in 2025 with a 9.5% operating margin. |
 
-| Reported fiscal year | Company with highest margin in this sample | Operating margin |
-|---|---|---:|
-| 2006 | Maersk | 14.4% |
-| 2022 | Maersk | 37.9% |
-| 2025 | Expeditors | 9.5% |
+[Read the company-specific analysis and supporting sources](Company_Insights.md).
 
-The 2022 and 2025 results were achieved by different groups. Rate cycles, changes in business scope and accounting treatment affect the comparison; no causal attribution is inferred from these ratios alone.
+## Data and methodology
 
-## Evidence and reproducibility
+Operating margin = reported operating profit (EBIT) ÷ revenue × 100.
 
-- [Company-specific financial insights](Company_Insights.md): context from annual reports and management disclosures.
+Sources include annual reports, SEC filings and issuer disclosures. The analysis covers ten selected fiscal years, not a continuous annual series. Interpolated values are illustrative. Group business models and reporting periods differ; NX FY2021 covers nine months. This is not a global top-ten ranking.
 
-- [Source data — 100 observations](Logistics_Margin_Data.csv): revenue, operating profit, units, calculated margin and row-level source links.
-- [Audit log](Audit_Log.csv): previous and corrected values, old and replacement sources, review status.
-- [Methodology and limitations](Methodology_and_LinkedIn_Post.md): accounting definitions, fiscal-year differences, comparability and music attribution.
-- [Arithmetic validation](validate.py): independently rerun the checks with Python.
-- [Editorial animation renderer](render_editorial.py): latest high-contrast 41.5-second 4:5 edition with readable attribution; smooth interpolation marked as illustrative.
-- [Original light theme](render_reach.py): preserved for comparison.
-- [Logo sources](Logo_Sources.csv): identification marks belong to their owners. No third-party logo/font/music binaries are distributed in this public folder.
+- [Financial dataset and source references](Logistics_Margin_Data.csv)
+- [Methodology and limitations](Methodology_and_LinkedIn_Post.md)
+- [Validation and correction log](Audit_Log.csv)
+- [Python animation code](render_editorial.py)
 
-### Run locally
+<details>
+<summary>Reproduce the analysis and animation</summary>
 
 Install Python 3.11+, Pillow and FFmpeg. Run from this directory:
+
 ```bash
 python validate.py
 python -m pip install "Pillow>=10.4,<14"
 python render_editorial.py --snapshot 2025
 python render_editorial.py
 ```
-The snapshot is saved to `output/snapshot_2025.png` and the MP4 to `output/logistics_editorial.mp4`. Snapshot export works without FFmpeg; video export requires FFmpeg on PATH. The renderer uses available system fonts or a bundled Pillow fallback and text identification by default. Supply authorized local assets in `logos/` and `fonts/` if desired. The public render intentionally omits music. Use `--help` for output options.
 
-### Data quality
+Outputs are saved under `output/`. Snapshot export does not require FFmpeg. The public renderer uses text labels and is silent; authorized local assets are optional. [Logo sources](Logo_Sources.csv) · [Alternative light renderer](render_reach.py).
 
-All 100 ratios recalculate to one decimal from referenced reported amounts. Thirty rows were strengthened by replacing secondary references with issuer reports/SEC evidence; 70 previously sourced rows were recalculated. The original and corrected values are tracked. In particular, UPS FY2016 uses the reported FY2016 statement (9.0%) instead of a later/secondary presentation (12.5%). This is a reproducible research dataset, not audited financial statements or an assurance opinion. Ten selected years, not a continuous annual dataset. Between reporting dates the animation interpolates purely for visualization; no intermediate values should be treated as observations.
+All 100 margins reconcile to reported amounts at one decimal place. Thirty source references were strengthened; the other 70 observations were recalculated. See the correction log for changes, including UPS FY2016. Arithmetic validation is not independent financial assurance.
 
-Independent analysis from public information. Views are personal; no employer affiliation, endorsement or confidential information is implied.
+The navy theme uses measured text contrast of approximately 17:1 against the canvas, compared with the [WCAG normal-text benchmark of 4.5:1](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum). Engagement effects have not been established.
 
-## Visual design evidence
+</details>
 
-The latest edition uses a midnight-navy canvas (#0C1729), near-white text (#F6F9FD) and teal accent (#62DCD2). Calculated WCAG relative-luminance contrast ratios: 16.99:1 primary text, 11.66:1 secondary text, 10.84:1 teal on the canvas. The ten bar colors have at least 5.36:1 against the lighter chart row. These exceed the [WCAG 2.2 normal-text 4.5:1 contrast guideline](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum), used here as a readability benchmark, not as formal video accessibility certification. Color selection is a design hypothesis, not an empirically demonstrated impression uplift. Test actual retention and engagement rather than assuming color alone predicts reach. The financial dataset is unchanged.
+Independent educational analysis of public financial information. No company affiliation or endorsement is implied.
