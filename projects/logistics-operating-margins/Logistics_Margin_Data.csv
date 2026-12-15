@@ -1,0 +1,101 @@
+company,year,revenue,operating_profit,unit,margin_pct,source,note
+CHR,2006,6556.194,417.8,USD m,6.4,https://d1lge852tjjqow.cloudfront.net/CIK-0001043277/0fb78ec2-4cb5-48fb-bf37-b97e936d993e.pdf#page=41,Operating income rounded to 0.1m.
+DHL,2006,60545,3872,EUR m,6.4,https://www.annualreportowl.com/DHL/2006/Annual%20Report?p=121,Historical scope included banking; later divestment changes comparability.
+DSV,2006,31972,1221,DKK m,3.8,https://investor.dsv.com/static-files/4d3f1b56-2ca2-45e6-b6f8-271748b483c7#page=7,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+EXPD,2006,4625966,375116,USD k,8.1,https://www.sec.gov/Archives/edgar/data/746515/000110465907010258/a07-4470_1ex99d1.htm,Company full-year release.
+FDX,2006,32294,3014,USD m,9.3,https://www.sec.gov/Archives/edgar/vprr/0604/06044910.pdf#page=67,Fiscal year ended May.
+JBH,2006,3328,373,USD m,11.2,https://www.sec.gov/Archives/edgar/data/728535/000143774910000493/jbhunt_10k-123109.htm,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+KN,2006,14886.7,600.7,CHF m,4.0,https://www.annualreports.com/HostedData/AnnualReportArchive/k/kuehne-nagel_2006.pdf#page=114,Net invoiced turnover.
+MAERSK,2006,44518,6423,USD m,14.4,https://investor.maersk.com/system/files-encrypted/nasdaq_kms/assets/2012/06/14/3-22-05/ANNACC2006UKnotes.pdf#page=4,Historical group included oil and gas.
+NX,2006,1793925,43187,JPY m,2.4,https://www.nipponexpress-holdings.com/en/pdf/ir/library/factbook/backnumber/WlsV.pdf#page=7,Nippon Express predecessor; fiscal year ended March of displayed year; JGAAP.
+UPS,2006,47547,6635,USD m,14.0,https://investors.ups.com/_assets/_9ca9d9d8cc7ea5618878266bd6e3c1f5/ups/db/1110/9409/annual_report/UPS_AR_06.pdf#page=34,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+CHR,2011,10336346,692730,USD k,6.7,https://www.sec.gov/Archives/edgar/vprr/1300/13001186.pdf#page=41,Reported consolidated operating income and revenue; recalculated from issuer filing.
+DHL,2011,52829,2436,EUR m,4.6,https://www.group.dhl.com/content/dam/deutschepostdhl/en/media-center/responsibility/dpdhl-corporate-responsibility-report-2015.pdf#page=145,2011 adjusted.
+DSV,2011,43710,2426,DKK m,5.6,https://investor.dsv.com/index.php/static-files/3cc0a756-090c-494c-8291-d746acc89457#page=3,EBIT before specials less net special costs.
+EXPD,2011,6150498,618327,USD k,10.1,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/2011-annual-report.pdf#page=51,Reported consolidated operating income and revenue; recalculated from issuer filing.
+FDX,2011,39304,2378,USD m,6.1,https://www.sec.gov/Archives/edgar/vprr/1300/13002814.pdf#page=75,Reported consolidated operating income and revenue; recalculated from issuer filing.
+JBH,2011,4526842,444233,USD k,9.8,https://www.sec.gov/Archives/edgar/data/728535/000143774913001883/jbht_10k-123112.htm,Annual revenue; operating income sum of four reported quarters: 89823+113443+118680+122287.
+KN,2011,16218,749,CHF m,4.6,https://assets.kuehne-nagel.com/f/331466/x/aa9097cba0/annual_report_2015_-_english.pdf#page=2,Net turnover.
+MAERSK,2011,49917,9144,USD m,18.3,https://investor.maersk.com/static-files/31e38be1-c7a3-4bf8-be04-94bd12b71463#page=9,Historical group included energy businesses.
+NX,2011,1617185,31629,JPY m,2.0,https://www.nipponexpress-holdings.com/en/pdf/ir/library/factbook/backnumber/WlsV.pdf#page=7,Nippon Express predecessor; fiscal year ended March of displayed year; JGAAP.
+UPS,2011,53105,6080,USD m,11.4,https://investors.ups.com/sec-filings/annual-filings/xbrl_doc_only/3036,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2015,13476084,858310,USD k,6.4,https://www.sec.gov/Archives/edgar/data/1043277/000104327717000004/chrw-10k2016.htm,Reported consolidated operating income and revenue; recalculated from issuer filing.
+DHL,2015,59230,2411,EUR m,4.1,https://www.group.dhl.com/content/dam/deutschepostdhl/en/media-center/responsibility/dpdhl-corporate-responsibility-report-2015.pdf#page=145,2011 adjusted.
+DSV,2015,50869,2992,DKK m,5.9,https://investor.dsv.com/index.php/static-files/3cc0a756-090c-494c-8291-d746acc89457#page=3,EBIT before specials less net special costs.
+EXPD,2015,6616632,721484,USD k,10.9,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/ar-2016/the-entire-2016-annual-report.pdf#page=53,Reported consolidated operating income and revenue; recalculated from issuer filing.
+FDX,2015,47453,1867,USD m,3.9,https://s21.q4cdn.com/665674268/files/doc_financials/annual/2016/FedEx_2016_Annual_Report.pdf#page=48,"Reported in 2016 annual report, includes pension mark-to-market effects under then-applicable accounting."
+JBH,2015,6187646,715694,USD k,11.6,https://www.jbhunt.com/content/dam/jbhunt/jbh/investor-relations/documents/annual-reports/Annual%20Report%20-%202016.pdf#page=104,Reported consolidated operating income and revenue; recalculated from issuer filing.
+KN,2015,16731,850,CHF m,5.1,https://assets.kuehne-nagel.com/f/331466/x/aa9097cba0/annual_report_2015_-_english.pdf#page=2,Net turnover.
+MAERSK,2015,40308,1870,USD m,4.6,https://investor.maersk.com/static-files/31e38be1-c7a3-4bf8-be04-94bd12b71463#page=9,Historical group included energy businesses.
+NX,2015,1924929,50811,JPY m,2.6,https://www.nipponexpress-holdings.com/en/pdf/ir/library/factbook/backnumber/WlsV.pdf#page=7,Nippon Express predecessor; fiscal year ended March of displayed year; JGAAP.
+UPS,2015,58363,7668,USD m,13.1,https://investors.ups.com/sec-filings/annual-filings/xbrl_doc_only/1543,"As reported in 2016 annual report, not adjusted or subsequently restated for pension presentation."
+CHR,2016,13144413,837531,USD k,6.4,https://www.sec.gov/Archives/edgar/data/1043277/000104327717000004/chrw-10k2016.htm,Reported consolidated operating income and revenue; recalculated from issuer filing.
+DHL,2016,57334,3491,EUR m,6.1,https://reporting-hub.group.dhl.com/ecomaXL/files/DPDHL-2020-Annual-Report.pdf#page=2,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DSV,2016,67747,2473,DKK m,3.7,https://investor.dsv.com/static-files/b4a43f5b-b7b1-47f1-bc18-b23a4355d3a7#page=10,EBIT before specials less special costs.
+EXPD,2016,6098037,670163,USD k,11.0,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/ar-2016/the-entire-2016-annual-report.pdf#page=53,Reported consolidated operating income and revenue; recalculated from issuer filing.
+FDX,2016,50365,3077,USD m,6.1,https://s21.q4cdn.com/665674268/files/doc_financials/annual/2016/FedEx_2016_Annual_Report.pdf#page=48,"Reported in 2016 annual report, includes pension mark-to-market effects under then-applicable accounting."
+JBH,2016,6555459,721020,USD k,11.0,https://www.jbhunt.com/content/dam/jbhunt/jbh/investor-relations/documents/annual-reports/Annual%20Report%20-%202016.pdf#page=104,Reported consolidated operating income and revenue; recalculated from issuer filing.
+KN,2016,16525,918,CHF m,5.6,https://home.kuehne-nagel.com/documents/20124/2216929/Annual_Report_2020.pdf/5c480a95-ba08-d9df-d4c1-03bf7b3bdb1d?t=1643720606891#page=2,Net turnover.
+MAERSK,2016,27646,-1008,USD m,-3.6,https://www.maersk.com/~/media_sc9/maersk/news/press-releases/files/2021/02/apmm-annual-report-2020_pdf.pdf#page=14,"Continuing operations, as presented in 2020 report."
+NX,2016,1909105,54778,JPY m,2.9,https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/21035382/50648904.pdf#page=83,Company integrated report 11-year summary; March 2016 JGAAP.
+UPS,2016,60906,5467,USD m,9.0,https://investors.ups.com/sec-filings/annual-filings/xbrl_doc_only/1543,"As reported in 2016 annual report, not adjusted or subsequently restated for pension presentation."
+CHR,2020,16207106,673268,USD k,4.2,https://www.sec.gov/Archives/edgar/data/1043277/000104327721000009/chrw-20201231.htm,Reported consolidated operating income and revenue; recalculated from issuer filing.
+DHL,2020,66806,4847,EUR m,7.3,https://reporting-hub.group.dhl.com/ecomaXL/files/DPDHL-2020-Annual-Report.pdf#page=2,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DSV,2020,115932,7356,DKK m,6.3,https://investor.dsv.com/static-files/b4a43f5b-b7b1-47f1-bc18-b23a4355d3a7#page=10,EBIT before specials less special costs.
+EXPD,2020,9584393,940437,USD k,9.8,https://www.sec.gov/Archives/edgar/data/746515/000156459022010381/expd-10k_20211231.htm,Reported consolidated operating income and revenue; recalculated from issuer filing.
+FDX,2020,69217,2417,USD m,3.5,https://s21.q4cdn.com/665674268/files/doc_downloads/statistical_books/2022/FedEx-Q4-FY22-Stat-Book.pdf#page=7,Issuer FY2022 statistical book; full-year consolidated totals; fiscal year ends May.
+JBH,2020,9636573,713119,USD k,7.4,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/2022-annual-report.pdf#page=141,Reported consolidated operating income and revenue; recalculated from issuer filing.
+KN,2020,20382,1070,CHF m,5.2,https://home.kuehne-nagel.com/documents/20124/2216929/Annual_Report_2020.pdf/5c480a95-ba08-d9df-d4c1-03bf7b3bdb1d?t=1643720606891#page=2,Net turnover.
+MAERSK,2020,39740,4186,USD m,10.5,https://www.maersk.com/~/media_sc9/maersk/news/press-releases/files/2021/02/apmm-annual-report-2020_pdf.pdf#page=14,"Continuing operations, as presented in 2020 report."
+NX,2020,2080352,59224,JPY m,2.8,https://www.nipponexpress.com/pdf/ir/library/annual/2020-n_f.pdf#page=40,Fiscal year ended March 2020 JGAAP.
+UPS,2020,84628,7684,USD m,9.1,https://investors.ups.com/sec-filings/all-sec-filings/xbrl_doc_only/1063,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2021,23102138,1082108,USD k,4.7,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001043277/22c1c6cd-79f5-4f8f-b94b-72b76de95df8.pdf#page=45,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DHL,2021,81747,7978,EUR m,9.8,https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/,Prior periods adjusted as presented in 2025 report.
+DSV,2021,182306,15745,DKK m,8.6,https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12,EBIT after special costs; 2025 includes Schenker from acquisition date.
+EXPD,2021,16523517,1909326,USD k,11.6,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2023-annual-report.pdf#page=60,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+FDX,2021,83959,5857,USD m,7.0,https://s21.q4cdn.com/665674268/files/doc_downloads/statistical_books/2022/FedEx-Q4-FY22-Stat-Book.pdf#page=7,Issuer FY2022 statistical book; full-year consolidated totals; fiscal year ends May.
+JBH,2021,12168302,1045530,USD k,8.6,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/2022-annual-report.pdf#page=141,Reported consolidated operating income and revenue; recalculated from issuer filing.
+KN,2021,32801,2946,CHF m,9.0,https://newsroom.kuehne-nagel.com/download/89258551-dcad-4dc4-9143-d5cef0bae0da/kn_2025_annualreport.pdf#page=2,Net turnover.
+MAERSK,2021,61787,19674,USD m,31.8,https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=7,"Reported EBIT; includes ocean, terminals, logistics."
+NX,2021,1756633,85497,JPY m,4.9,https://www.nipponexpress-holdings.com/en/ir/finance/highlights/index.html,"2021 nine months Apr-Dec, IFRS comparative; 2022 onward IFRS; holding company established in 2022."
+UPS,2021,97287,12810,USD m,13.2,https://www.sec.gov/Archives/edgar/data/1090727/000109072724000020/upsannualreport.pdf#page=156,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2022,24696625,1266782,USD k,5.1,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001043277/22c1c6cd-79f5-4f8f-b94b-72b76de95df8.pdf#page=45,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DHL,2022,94436,8436,EUR m,8.9,https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/,Prior periods adjusted as presented in 2025 report.
+DSV,2022,235665,24087,DKK m,10.2,https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12,EBIT after special costs; 2025 includes Schenker from acquisition date.
+EXPD,2022,17071284,1824371,USD k,10.7,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2023-annual-report.pdf#page=60,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+FDX,2022,93512,6245,USD m,6.7,https://s21.q4cdn.com/665674268/files/doc_downloads/statistical_books/2022/FedEx-Q4-FY22-Stat-Book.pdf#page=7,Issuer FY2022 statistical book; full-year consolidated totals; fiscal year ends May.
+JBH,2022,14813999,1331553,USD k,9.0,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/2022-annual-report.pdf#page=141,Reported consolidated operating income and revenue; recalculated from issuer filing.
+KN,2022,39398,3763,CHF m,9.6,https://newsroom.kuehne-nagel.com/download/89258551-dcad-4dc4-9143-d5cef0bae0da/kn_2025_annualreport.pdf#page=2,Net turnover.
+MAERSK,2022,81529,30860,USD m,37.9,https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=7,"Reported EBIT; includes ocean, terminals, logistics."
+NX,2022,2618659,155510,JPY m,5.9,https://www.nipponexpress-holdings.com/en/ir/finance/highlights/index.html,"2021 nine months Apr-Dec, IFRS comparative; 2022 onward IFRS; holding company established in 2022."
+UPS,2022,100338,13094,USD m,13.0,https://www.sec.gov/Archives/edgar/data/1090727/000109072724000020/upsannualreport.pdf#page=156,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2023,17596443,514607,USD k,2.9,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001043277/22c1c6cd-79f5-4f8f-b94b-72b76de95df8.pdf#page=45,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DHL,2023,81758,6343,EUR m,7.8,https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/,Prior periods adjusted as presented in 2025 report.
+DSV,2023,150785,17723,DKK m,11.8,https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12,EBIT after special costs; 2025 includes Schenker from acquisition date.
+EXPD,2023,9300110,939933,USD k,10.1,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2023-annual-report.pdf#page=60,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+FDX,2023,90155,4912,USD m,5.4,https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/R25.htm,Reported consolidated operating income and revenue; recalculated from issuer filing.
+JBH,2023,12829665,993196,USD k,7.7,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/annual-report-2025.pdf#page=133,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+KN,2023,23849,1903,CHF m,8.0,https://newsroom.kuehne-nagel.com/download/89258551-dcad-4dc4-9143-d5cef0bae0da/kn_2025_annualreport.pdf#page=2,Net turnover.
+MAERSK,2023,51065,3934,USD m,7.7,https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=7,"Reported EBIT; includes ocean, terminals, logistics."
+NX,2023,2239017,60098,JPY m,2.7,https://www.nipponexpress-holdings.com/en/ir/finance/highlights/index.html,"2021 nine months Apr-Dec, IFRS comparative; 2022 onward IFRS; holding company established in 2022."
+UPS,2023,90958,9141,USD m,10.0,https://www.sec.gov/Archives/edgar/data/1090727/000109072724000020/upsannualreport.pdf#page=156,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2024,17724956,669141,USD k,3.8,https://materials.proxyvote.com/Approved/12541W/20260311/AR_627556.PDF#page=52,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DHL,2024,84186,5886,EUR m,7.0,https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/,Prior periods adjusted as presented in 2025 report.
+DSV,2024,167106,15243,DKK m,9.1,https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12,EBIT after special costs; 2025 includes Schenker from acquisition date.
+EXPD,2024,10600515,1041323,USD k,9.8,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2025-annual-report.pdf#page=62,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+FDX,2024,87693,5559,USD m,6.3,https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm,May fiscal year-end.
+JBH,2024,12087204,831225,USD k,6.9,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/annual-report-2025.pdf#page=133,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+KN,2024,24802,1654,CHF m,6.7,https://newsroom.kuehne-nagel.com/download/89258551-dcad-4dc4-9143-d5cef0bae0da/kn_2025_annualreport.pdf#page=2,Net turnover.
+MAERSK,2024,55482,6499,USD m,11.7,https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=7,"Reported EBIT; includes ocean, terminals, logistics."
+NX,2024,2577643,49078,JPY m,1.9,https://www.nipponexpress-holdings.com/en/ir/finance/highlights/index.html,"2021 nine months Apr-Dec, IFRS comparative; 2022 onward IFRS; holding company established in 2022."
+UPS,2024,91070,8468,USD m,9.3,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019882/ups2025arsa.pdf#page=182,Reported consolidated operating income and revenue; recalculated from issuer filing.
+CHR,2025,16232763,794961,USD k,4.9,https://materials.proxyvote.com/Approved/12541W/20260311/AR_627556.PDF#page=52,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+DHL,2025,82855,6103,EUR m,7.4,https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/,Prior periods adjusted as presented in 2025 report.
+DSV,2025,247331,15084,DKK m,6.1,https://investor.dsv.com/static-files/452d9cee-09be-415c-ab4c-dd0341fbd4a7#page=12,EBIT after special costs; 2025 includes Schenker from acquisition date.
+EXPD,2025,11069009,1052546,USD k,9.5,https://investor.expeditors.com/~/media/Files/E/Expeditors-IR-V2/annual-reports/expd-2025-annual-report.pdf#page=62,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+FDX,2025,87926,5217,USD m,5.9,https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm,May fiscal year-end.
+JBH,2025,11999096,865069,USD k,7.2,https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/annual-reports/annual-report-2025.pdf#page=133,Reported consolidated revenue and operating profit; ratio recalculated from cited report.
+KN,2025,24476,1242,CHF m,5.1,https://newsroom.kuehne-nagel.com/download/89258551-dcad-4dc4-9143-d5cef0bae0da/kn_2025_annualreport.pdf#page=2,Net turnover.
+MAERSK,2025,53988,3500,USD m,6.5,https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135#page=7,"Reported EBIT; includes ocean, terminals, logistics."
+NX,2025,2574826,51481,JPY m,2.0,https://www.nipponexpress-holdings.com/en/ir/finance/highlights/index.html,"2021 nine months Apr-Dec, IFRS comparative; 2022 onward IFRS; holding company established in 2022."
+UPS,2025,88661,7867,USD m,8.9,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019882/ups2025arsa.pdf#page=182,Reported consolidated operating income and revenue; recalculated from issuer filing.
